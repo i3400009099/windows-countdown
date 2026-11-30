@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1EDAAAE9-E94C-4BA2-9F6A-4CFB70124B51}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CountdownTool</RootNamespace>
+    <AssemblyName>CounterTests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <OutputPath>bin\$(Configuration)\CounterTests\</OutputPath>
+    <IntermediateOutputPath>obj\$(Configuration)\CounterTests\</IntermediateOutputPath>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <StartupObject>CounterTests</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' "><DebugSymbols>true</DebugSymbols><DebugType>full</DebugType><Optimize>false</Optimize></PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' "><DebugType>pdbonly</DebugType><Optimize>true</Optimize></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" /><Reference Include="System.Core" /><Reference Include="System.Drawing" /><Reference Include="System.Windows.Forms" />
+    <Compile Include="source\Countdown.cs" />
+    <Compile Include="source\CounterTests.cs" />
+  </ItemGroup>
+  
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

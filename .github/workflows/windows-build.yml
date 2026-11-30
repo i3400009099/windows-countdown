@@ -1,0 +1,30 @@
+name: Windows build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build Windows executable
+        shell: cmd
+        run: Build.cmd /nopause
+      - name: Run timer core tests
+        shell: cmd
+        run: Verify.cmd /nopause
+      - name: Upload executable
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Countdown-Windows
+          path: Countdown.exe
+          if-no-files-found: error

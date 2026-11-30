@@ -1,0 +1,17 @@
+root = true
+
+[*]
+charset = utf-8
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+
+[*.cs]
+charset = utf-8-bom
+end_of_line = crlf
+
+[*.cmd]
+end_of_line = crlf
+
+[*.{yml,yaml}]
+indent_size = 2

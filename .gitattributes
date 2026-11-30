@@ -1,0 +1,8 @@
+* text=auto
+*.cs text eol=crlf
+*.cmd text eol=crlf
+*.md text eol=lf
+*.yml text eol=lf
+*.csproj text eol=crlf
+*.wav binary
+*.ico binary

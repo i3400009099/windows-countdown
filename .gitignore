@@ -1,0 +1,15 @@
+# Generated programs and build output
+*.exe
+*.pdb
+bin/
+obj/
+artifacts/
+TestResults/
+.vs/
+*.user
+*.suo
+# Local tools and scratch data
+work/
+.dotnet/
+.DS_Store
+Thumbs.db
